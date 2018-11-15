@@ -17,4 +17,4 @@
 
 ## 团队github地址
 
-* [github](https://github.com/SixGiants/CPP)
+* [github](https://github.com/16GCC-SE/CPP)
